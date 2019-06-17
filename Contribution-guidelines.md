@@ -1,4 +1,4 @@
-Here is a some general guidelines to follow while contributing.
+Here is a some general guidelines to follow while contributing. Adding important rules is welcome, but changing existing ones isn't.
 
 ## Style guide
 
